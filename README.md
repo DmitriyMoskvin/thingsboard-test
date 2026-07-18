@@ -1,4 +1,5 @@
 # Тестовое задание Junior IoT Engineer
+![Demo](screenshots/demo.gif)
 
 ## Описание
 
