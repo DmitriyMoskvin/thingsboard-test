@@ -29,6 +29,8 @@ docker-compose.yml   - запуск ThingsBoard и PostgreSQL
 emulator.py          - эмулятор ПВУ
 reset.py             - сброс состояния устройства
 requirements.txt     - зависимости Python
+demo.mp4             - Видео демонстрации
+screenshots          - Скриншоты работы
 ```
 
 ## Запуск
